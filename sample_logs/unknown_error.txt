@@ -1,0 +1,4 @@
+Started by user Charan
++ ./run.sh
+Something strange happened
+Finished: FAILURE

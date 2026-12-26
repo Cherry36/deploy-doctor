@@ -1,0 +1,5 @@
+Started by user Charan
++ java -jar target/app.jar
+Starting application on port 8080
+ERROR: java.net.BindException: Address already in use
+Finished: FAILURE

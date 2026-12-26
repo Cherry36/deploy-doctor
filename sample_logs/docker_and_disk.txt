@@ -1,0 +1,5 @@
+Started by GitHub push
++ docker build -t myapp:15 .
+Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+write /var/lib/jenkins/workspace/tmp: No space left on device
+Finished: FAILURE

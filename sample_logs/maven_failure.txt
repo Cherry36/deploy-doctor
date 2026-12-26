@@ -1,0 +1,7 @@
+Started by user Charan
+[Pipeline] stage (Build)
++ mvn -B clean package
+[INFO] Scanning for projects...
+[ERROR] Failed to execute goal on project devops-webapp: Could not resolve dependencies for project com.charan.devops:devops-webapp:war:1.0.0
+[INFO] BUILD FAILURE
+Finished: FAILURE
