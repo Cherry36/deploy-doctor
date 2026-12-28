@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="30">
+  <title>Deploy Doctor</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; padding: 0 16px; color: #222; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+    th { background: #f3f4f6; }
+    .total { font-size: 18px; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Deploy Doctor</h1>
+  <p class="total">Failed builds found so far: <b>{{ total }}</b></p>
+
+  <table>
+    <tr><th>Time</th><th>Job</th><th>Build</th><th>Problem</th></tr>
+    {% for f in failures %}
+    <tr>
+      <td>{{ f["found_at"] }}</td>
+      <td>{{ f["job"] }}</td>
+      <td><a href="{{ f['build_url'] }}console">#{{ f["build_number"] }}</a></td>
+      <td>{{ f["problems"] }}</td>
+    </tr>
+    {% else %}
+    <tr><td colspan="4">No failed builds yet.</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
